@@ -1,0 +1,601 @@
+{
+  "schoolName": "St. Anthony's Convent School",
+  "tagline": "Learning Today, Leading Tomorrow",
+  "logo": "/images/logo.png",
+  "primaryColor": "#1E40AF",
+  "secondaryColor": "#F59E0B",
+  "address": "Railway Dairy Colony, Railway Colony, Gorakhpur-273012, Uttar Pradesh",
+  "phone": "+91 9876543210",
+  "email": "info@saintnthony.edu.in",
+  "website": "www.saintnthony.edu.in",
+  "whatsappNumber": "919876543210",
+  "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3561.5!2d83.37!3d26.76!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjbCsDQ1JzM2LjAiTiA4M8KwMjInMTIuMCJF!5e0!3m2!1sen!2sin!4v1",
+  "principalName": "Dr. Anita Sharma",
+  "principalPhoto": "/images/principal.jpg",
+  "principalMessage": "At St. Anthony's Convent School, we believe that every child is a unique individual who needs a secure, caring, and stimulating atmosphere in which to grow and mature emotionally, intellectually, physically, and socially. Our dedicated staff provides a safe, child-centered environment where creativity, exploration, and discovery are nurtured. We are committed to developing each student's full potential through academic excellence, character building, and innovative teaching methodologies.",
+  "heroImages": [
+    "https://images.pexels.com/photos/30945258/pexels-photo-30945258.jpeg",
+    "https://images.pexels.com/photos/30945258/pexels-photo-30945258.jpeg",
+    "https://images.pexels.com/photos/30945258/pexels-photo-30945258.jpeg"
+  ],
+  "about": {
+    "title": "About Our School",
+    "description": "St. Anthony's Convent School has been a beacon of educational excellence since 1998. Affiliated with CBSE, New Delhi, our institution is dedicated to providing holistic education that nurtures young minds and prepares them for the challenges of tomorrow. With state-of-the-art infrastructure and a team of highly qualified educators, we ensure that every student receives the best possible learning experience.",
+    "mission": "To empower students with knowledge, skills, and values that enable them to become responsible global citizens and lifelong learners.",
+    "vision": "To be a leading educational institution recognized for academic excellence, innovation, and the holistic development of students.",
+    "history": "Founded in 1998 by visionary educationists, St. Anthony's Convent School started with just 50 students and 5 teachers. Over the past 25+ years, we have grown into one of the most prestigious educational institutions in the region, with over 5000 students and 250+ dedicated faculty members.",
+    "image": "/images/about.jpg"
+  },
+  "stats": {
+    "students": "5000+",
+    "teachers": "250+",
+    "classrooms": "100+",
+    "years": "25+"
+  },
+  "whyChooseUs": [
+    {
+      "title": "Academic Excellence",
+      "description": "Consistently top results in board examinations with 100% pass rate and numerous merit positions.",
+      "icon": "GraduationCap"
+    },
+    {
+      "title": "Experienced Faculty",
+      "description": "Highly qualified and trained teachers committed to nurturing every student's potential.",
+      "icon": "Users"
+    },
+    {
+      "title": "Modern Infrastructure",
+      "description": "State-of-the-art campus with smart classrooms, labs, and sports facilities.",
+      "icon": "Building2"
+    },
+    {
+      "title": "Holistic Development",
+      "description": "Equal emphasis on academics, sports, arts, and extracurricular activities.",
+      "icon": "Heart"
+    },
+    {
+      "title": "Safe Environment",
+      "description": "CCTV monitored campus with trained security personnel and anti-bullying policies.",
+      "icon": "Shield"
+    },
+    {
+      "title": "Technology Driven",
+      "description": "Digital learning tools, online portals, and ERP system for seamless education.",
+      "icon": "Laptop"
+    }
+  ],
+  "facilities": [
+    {
+      "title": "Smart Classrooms",
+      "image": "/images/facility-smart.jpg",
+      "description": "Interactive digital boards and multimedia-equipped classrooms for engaging learning experiences.",
+      "icon": "Monitor"
+    },
+    {
+      "title": "Science Laboratories",
+      "image": "/images/facility-lab.jpg",
+      "description": "Fully equipped Physics, Chemistry, Biology, and Computer Science labs for hands-on experiments.",
+      "icon": "FlaskConical"
+    },
+    {
+      "title": "Library & Resource Center",
+      "image": "/images/facility-library.jpg",
+      "description": "Extensive collection of books, journals, e-resources, and a dedicated reading hall.",
+      "icon": "BookOpen"
+    },
+    {
+      "title": "Sports Complex",
+      "image": "/images/facility-sports.jpg",
+      "description": "Olympic-size swimming pool, cricket ground, basketball courts, and indoor games facility.",
+      "icon": "Trophy"
+    },
+    {
+      "title": "Performing Arts Center",
+      "image": "/images/facility-arts.jpg",
+      "description": "Dedicated spaces for music, dance, drama, and fine arts with professional equipment.",
+      "icon": "Music"
+    },
+    {
+      "title": "Transport",
+      "image": "/images/facility-transport.jpg",
+      "description": "GPS-enabled fleet of buses covering all major routes with trained drivers and attendants.",
+      "icon": "Bus"
+    }
+  ],
+  "academics": {
+    "description": "Our comprehensive curriculum is designed to foster critical thinking, creativity, and a love for learning. We follow the CBSE curriculum enriched with international best practices.",
+    "levels": [
+      {
+        "title": "Pre-Primary (Nursery - KG)",
+        "grades": "Nursery, LKG, UKG",
+        "description": "Play-based learning with focus on motor skills, language development, and social skills through interactive activities.",
+        "image": "/images/academic-preprimary.jpg"
+      },
+      {
+        "title": "Primary (Classes I - V)",
+        "grades": "Class I to V",
+        "description": "Strong foundation in core subjects with emphasis on conceptual understanding and activity-based learning.",
+        "image": "/images/academic-primary.jpg"
+      },
+      {
+        "title": "Middle School (Classes VI - VIII)",
+        "grades": "Class VI to VIII",
+        "description": "Expanded curriculum with specialized subject teachers, lab work, and project-based assessments.",
+        "image": "/images/academic-middle.jpg"
+      },
+      {
+        "title": "Secondary (Classes IX - X)",
+        "grades": "Class IX to X",
+        "description": "Board exam preparation with comprehensive coaching, regular assessments, and career guidance.",
+        "image": "/images/academic-secondary.jpg"
+      },
+      {
+        "title": "Senior Secondary (Classes XI - XII)",
+        "grades": "Class XI to XII",
+        "description": "Specialized streams — Science, Commerce, and Humanities — with competitive exam preparation.",
+        "image": "/images/academic-senior.jpg"
+      }
+    ],
+    "methodology": [
+      "Activity-Based Learning (ABL)",
+      "Project-Based Assessments",
+      "Flipped Classroom Model",
+      "Collaborative Learning",
+      "Digital & Blended Learning",
+      "Experiential Field Trips"
+    ]
+  },
+  "admissions": {
+    "description": "We welcome applications from students who are eager to learn and grow in a nurturing environment. Our admission process is designed to be transparent and fair.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Online Registration",
+        "description": "Fill out the online application form and pay the registration fee."
+      },
+      {
+        "step": 2,
+        "title": "Document Submission",
+        "description": "Submit required documents including birth certificate, previous school records, and photographs."
+      },
+      {
+        "step": 3,
+        "title": "Interaction Round",
+        "description": "Attend the parent-student interaction session with the admission committee."
+      },
+      {
+        "step": 4,
+        "title": "Admission Confirmation",
+        "description": "Upon selection, complete the fee payment and collect the welcome kit."
+      }
+    ],
+    "documents": [
+      "Birth Certificate (Original & Copy)",
+      "Transfer Certificate from previous school",
+      "Report Card of last 2 years",
+      "4 Passport-size photographs",
+      "Aadhar Card of student and parents",
+      "Address Proof",
+      "Medical Fitness Certificate"
+    ],
+    "agePolicy": "The child must be 3+ years as of March 31st of the admission year for Nursery. Age criteria for other classes follow CBSE guidelines.",
+    "brochureLink": "/downloads/school-brochure.pdf"
+  },
+  "faculty": [
+    {
+      "name": "Dr. Anita Sharma",
+      "designation": "Principal",
+      "photo": "/images/faculty1.jpg",
+      "qualification": "Ph.D. in Education, M.Ed., B.Ed.",
+      "department": "Administration"
+    },
+    {
+      "name": "Mr. Rajesh Kumar",
+      "designation": "Vice Principal",
+      "photo": "/images/faculty2.jpg",
+      "qualification": "M.Sc. Mathematics, B.Ed.",
+      "department": "Mathematics"
+    },
+    {
+      "name": "Mrs. Priya Singh",
+      "designation": "Head of Science Department",
+      "photo": "/images/faculty3.jpg",
+      "qualification": "M.Sc. Physics, B.Ed.",
+      "department": "Science"
+    },
+    {
+      "name": "Mr. Amit Verma",
+      "designation": "Senior English Teacher",
+      "photo": "/images/faculty4.jpg",
+      "qualification": "M.A. English Literature, B.Ed.",
+      "department": "English"
+    },
+    {
+      "name": "Mrs. Sunita Gupta",
+      "designation": "Head of Primary Section",
+      "photo": "/images/faculty5.jpg",
+      "qualification": "M.A. Child Psychology, B.Ed.",
+      "department": "Primary"
+    },
+    {
+      "name": "Mr. Vikram Patel",
+      "designation": "Sports Director",
+      "photo": "/images/faculty6.jpg",
+      "qualification": "M.P.Ed., NIS Coach",
+      "department": "Sports"
+    },
+    {
+      "name": "Mrs. Neha Agarwal",
+      "designation": "Computer Science Head",
+      "photo": "/images/faculty7.jpg",
+      "qualification": "M.Tech. Computer Science, B.Ed.",
+      "department": "Computer Science"
+    },
+    {
+      "name": "Dr. Sanjay Mishra",
+      "designation": "Chemistry Faculty",
+      "photo": "/images/faculty8.jpg",
+      "qualification": "Ph.D. Chemistry, M.Sc., B.Ed.",
+      "department": "Science"
+    }
+  ],
+  "events": [
+    {
+      "title": "Annual Science Exhibition 2025",
+      "date": "2025-11-15",
+      "image": "/images/event1.jpg",
+      "description": "Students showcase innovative science projects and working models. Open to parents and the public.",
+      "category": "Academic"
+    },
+    {
+      "title": "Inter-School Sports Tournament",
+      "date": "2025-12-01",
+      "image": "/images/event2.jpg",
+      "description": "Annual inter-school sports competition featuring athletics, cricket, basketball, and swimming.",
+      "category": "Sports"
+    },
+    {
+      "title": "Annual Day Celebration",
+      "date": "2025-12-20",
+      "image": "/images/event3.jpg",
+      "description": "Grand celebration featuring cultural performances, prize distribution, and chief guest address.",
+      "category": "Cultural"
+    },
+    {
+      "title": "Parent-Teacher Meeting",
+      "date": "2026-01-10",
+      "image": "/images/event4.jpg",
+      "description": "Interactive session for parents to discuss student progress and academic plans with teachers.",
+      "category": "Academic"
+    },
+    {
+      "title": "Republic Day Celebration",
+      "date": "2026-01-26",
+      "image": "/images/event5.jpg",
+      "description": "Flag hoisting ceremony, patriotic performances, and march past by NCC cadets.",
+      "category": "National"
+    },
+    {
+      "title": "Art & Craft Workshop",
+      "date": "2026-02-14",
+      "image": "/images/event6.jpg",
+      "description": "Creative workshop for students featuring painting, sculpture, and mixed media art forms.",
+      "category": "Cultural"
+    }
+  ],
+  "gallery": [
+    {
+      "image": "/images/gallery1.jpg",
+      "category": "Campus",
+      "title": "Main Building"
+    },
+    {
+      "image": "/images/gallery2.jpg",
+      "category": "Campus",
+      "title": "School Entrance"
+    },
+    {
+      "image": "/images/gallery3.jpg",
+      "category": "Sports",
+      "title": "Cricket Ground"
+    },
+    {
+      "image": "/images/gallery4.jpg",
+      "category": "Events",
+      "title": "Annual Day"
+    },
+    {
+      "image": "/images/gallery5.jpg",
+      "category": "Academics",
+      "title": "Science Lab"
+    },
+    {
+      "image": "/images/gallery6.jpg",
+      "category": "Sports",
+      "title": "Swimming Pool"
+    },
+    {
+      "image": "/images/gallery7.jpg",
+      "category": "Events",
+      "title": "Cultural Program"
+    },
+    {
+      "image": "/images/gallery8.jpg",
+      "category": "Academics",
+      "title": "Library"
+    },
+    {
+      "image": "/images/gallery9.jpg",
+      "category": "Campus",
+      "title": "Playground"
+    },
+    {
+      "image": "/images/gallery10.jpg",
+      "category": "Events",
+      "title": "Science Fair"
+    },
+    {
+      "image": "/images/gallery11.jpg",
+      "category": "Sports",
+      "title": "Basketball Court"
+    },
+    {
+      "image": "/images/gallery12.jpg",
+      "category": "Academics",
+      "title": "Computer Lab"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Mr. Rakesh Agarwal",
+      "role": "Parent of Aryan (Class X)",
+      "message": "St. Anthony's Convent School has transformed my son's approach to learning. The teachers are incredibly dedicated and the school's focus on holistic development is truly commendable.",
+      "avatar": "/images/testimonial1.jpg"
+    },
+    {
+      "name": "Mrs. Priyanka Jain",
+      "role": "Parent of Ananya (Class VII)",
+      "message": "The school's infrastructure and teaching methodology are world-class. My daughter has blossomed in this nurturing environment. Highly recommend to all parents!",
+      "avatar": "/images/testimonial2.jpg"
+    },
+    {
+      "name": "Rohit Sharma",
+      "role": "Alumni, Batch of 2020",
+      "message": "The values and education I received here laid the foundation for my success. The school prepared me not just for exams but for life. Forever grateful to my teachers.",
+      "avatar": "/images/testimonial3.jpg"
+    },
+    {
+      "name": "Mrs. Meena Kapoor",
+      "role": "Parent of Tanvi (Class III)",
+      "message": "As a parent, I feel at ease knowing my child is in safe hands. The pre-primary section is excellent with its play-based learning approach. My daughter loves going to school!",
+      "avatar": "/images/testimonial4.jpg"
+    }
+  ],
+  "mandatoryDisclosure": [
+    {
+      "category": "General Information",
+      "items": [
+        {
+          "label": "Name of School",
+          "value": "St. Anthony's Convent School"
+        },
+        {
+          "label": "Affiliation No.",
+          "value": "2131234"
+        },
+        {
+          "label": "School Code",
+          "value": "12345"
+        },
+        {
+          "label": "Year of Establishment",
+          "value": "1998"
+        },
+        {
+          "label": "Type of School",
+          "value": "Co-Educational"
+        },
+        {
+          "label": "Medium of Instruction",
+          "value": "English"
+        }
+      ]
+    },
+    {
+      "category": "Infrastructure",
+      "items": [
+        {
+          "label": "Total Area of Campus",
+          "value": "5 Acres"
+        },
+        {
+          "label": "Built-up Area",
+          "value": "50,000 sq. ft."
+        },
+        {
+          "label": "Number of Classrooms",
+          "value": "100+"
+        },
+        {
+          "label": "Science Labs",
+          "value": "6"
+        },
+        {
+          "label": "Computer Labs",
+          "value": "3"
+        },
+        {
+          "label": "Library",
+          "value": "Yes (20,000+ books)"
+        }
+      ]
+    },
+    {
+      "category": "Staff Details",
+      "items": [
+        {
+          "label": "Total Teaching Staff",
+          "value": "250+"
+        },
+        {
+          "label": "PGT Teachers",
+          "value": "60"
+        },
+        {
+          "label": "TGT Teachers",
+          "value": "90"
+        },
+        {
+          "label": "PRT Teachers",
+          "value": "80"
+        },
+        {
+          "label": "Non-Teaching Staff",
+          "value": "50"
+        },
+        {
+          "label": "Student-Teacher Ratio",
+          "value": "20:1"
+        }
+      ]
+    }
+  ],
+  "downloads": [
+    {
+      "title": "School Brochure 2025-26",
+      "file": "/downloads/brochure.pdf",
+      "category": "General",
+      "size": "2.5 MB"
+    },
+    {
+      "title": "Admission Form",
+      "file": "/downloads/admission-form.pdf",
+      "category": "Admissions",
+      "size": "500 KB"
+    },
+    {
+      "title": "Fee Structure 2025-26",
+      "file": "/downloads/fee-structure.pdf",
+      "category": "Fee",
+      "size": "300 KB"
+    },
+    {
+      "title": "Academic Calendar",
+      "file": "/downloads/academic-calendar.pdf",
+      "category": "Academic",
+      "size": "1.2 MB"
+    },
+    {
+      "title": "School Uniform Guidelines",
+      "file": "/downloads/uniform-guide.pdf",
+      "category": "General",
+      "size": "800 KB"
+    },
+    {
+      "title": "Transport Route Map",
+      "file": "/downloads/transport-routes.pdf",
+      "category": "Transport",
+      "size": "1.5 MB"
+    },
+    {
+      "title": "Holiday List 2025-26",
+      "file": "/downloads/holiday-list.pdf",
+      "category": "Academic",
+      "size": "200 KB"
+    },
+    {
+      "title": "CBSE Affiliation Certificate",
+      "file": "/downloads/cbse-certificate.pdf",
+      "category": "Legal",
+      "size": "400 KB"
+    }
+  ],
+  "careers": [
+    {
+      "title": "PGT Mathematics",
+      "department": "Mathematics",
+      "type": "Full-Time",
+      "description": "We are looking for an experienced PGT Mathematics teacher for Classes XI-XII with strong subject knowledge and excellent communication skills.",
+      "qualifications": [
+        "M.Sc. Mathematics",
+        "B.Ed.",
+        "Minimum 5 years of teaching experience",
+        "CBSE board experience preferred"
+      ],
+      "deadline": "2026-03-31"
+    },
+    {
+      "title": "TGT English",
+      "department": "English",
+      "type": "Full-Time",
+      "description": "Seeking a creative and passionate English teacher for middle school with proficiency in modern teaching methodologies.",
+      "qualifications": [
+        "M.A. English",
+        "B.Ed.",
+        "Minimum 3 years experience",
+        "Proficiency in spoken English"
+      ],
+      "deadline": "2026-03-31"
+    },
+    {
+      "title": "Computer Science Instructor",
+      "department": "Computer Science",
+      "type": "Full-Time",
+      "description": "Looking for a tech-savvy instructor to teach programming, robotics, and digital literacy to students from Classes VI-XII.",
+      "qualifications": [
+        "B.Tech/M.Tech in CS/IT",
+        "B.Ed. preferred",
+        "Knowledge of Python, Scratch, and web development",
+        "Experience with EdTech tools"
+      ],
+      "deadline": "2026-04-15"
+    }
+  ],
+  "announcements": [
+    {
+      "text": "Admissions open for session 2026-27! Apply now.",
+      "type": "urgent"
+    },
+    {
+      "text": "Annual Day celebration on December 20th. All parents are invited.",
+      "type": "event"
+    },
+    {
+      "text": "Winter vacation from December 25th to January 5th.",
+      "type": "info"
+    },
+    {
+      "text": "Board exam preparation classes begin from January 15th.",
+      "type": "info"
+    }
+  ],
+  "notices": [
+    {
+      "title": "Admissions Open 2026-27",
+      "date": "2025-11-01",
+      "description": "Online registration for new admissions for the academic year 2026-27 is now open. Limited seats available."
+    },
+    {
+      "title": "Holiday Notice",
+      "date": "2025-12-20",
+      "description": "School will remain closed from December 25, 2025 to January 5, 2026 for winter vacation."
+    },
+    {
+      "title": "Parent-Teacher Meeting",
+      "date": "2026-01-08",
+      "description": "PTM for Classes VI-XII will be held on January 10, 2026 from 9 AM to 1 PM."
+    }
+  ],
+  "socialLinks": {
+    "facebook": "https://facebook.com/cityinternationalschool",
+    "instagram": "https://instagram.com/cityinternationalschool",
+    "youtube": "https://youtube.com/@cityinternationalschool",
+    "twitter": "https://twitter.com/cityintlschool"
+  },
+  "ctaSection": {
+    "title": "Begin Your Child's Journey With Us",
+    "description": "Join our family of 5000+ students and give your child the education they deserve. Admissions are now open for the upcoming academic session.",
+    "buttonText": "Apply for Admission",
+    "buttonLink": "/admissions"
+  }
+}
